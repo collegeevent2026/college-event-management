@@ -17,7 +17,7 @@ from datetime import datetime
 from flask import Flask, request, redirect, url_for, render_template_string, flash, g
 
 APP_TITLE = "College Event Management"
-DB_PATH = "college_events.db"
+DB_PATH = "/tmp/college_events.db"
 
 app = Flask(__name__)
 app.secret_key = "change-this-secret-key"
